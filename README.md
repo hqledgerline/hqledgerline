@@ -26,7 +26,7 @@ Since 30 December 2026, these Actors have used pay-per-event pricing. The links 
 | [UK Visa Sponsor Register Scraper](https://apify.com/ledgerlinehq/uk-visa-sponsor-register/pricing) | Sponsor Record: $0.002 per event<br>Sponsor Change: $0.008 per event |
 | [UK Food Hygiene Ratings Scraper](https://apify.com/ledgerlinehq/uk-food-hygiene-leads/pricing) | Food Establishment Extracted: $0.003 per event |
 | [UK & EU Grants Scraper](https://apify.com/ledgerlinehq/uk-eu-grants-monitor/pricing) | Grant Opportunity: $0.005 per event<br>New Grant Opportunity: $0.010 per event |
-| [Tech Stack Detector](https://apify.com/ledgerlinehq/b2b-domain-intel-mcp/pricing) | Domain Enriched: $0.005 per event |
+| [Tech Stack Detector](https://apify.com/ledgerlinehq/b2b-domain-intel-mcp/pricing) | Domain Enriched: $0.002 per event |
 
 Each Actor also charges an Actor start event of $0.00005 per GB of memory, with a minimum of one start event. Apify platform usage is included in these prices and is not charged separately to the user. Set a result limit and a maximum charge per run to control spending.
 
@@ -35,6 +35,9 @@ Each Actor also charges an Actor start event of $0.00005 per GB of memory, with 
 - [UK open data examples for Apify](https://github.com/hqledgerline/uk-open-data-apify-examples): Python scripts, example inputs, CSV export and MCP setup.
 - [How to monitor new UK government tenders automatically](https://github.com/hqledgerline/uk-open-data-apify-examples/blob/main/guides/monitor-uk-government-tenders.md)
 - [How to track new UK visa sponsor licences automatically](https://github.com/hqledgerline/uk-open-data-apify-examples/blob/main/guides/track-uk-visa-sponsor-licences.md)
+- [How to export UK food hygiene ratings to CSV](https://github.com/hqledgerline/uk-open-data-apify-examples/blob/main/guides/export-uk-food-hygiene-ratings.md)
+- [How to check the technology stack of a list of company websites](https://github.com/hqledgerline/uk-open-data-apify-examples/blob/main/guides/check-website-technology-stack.md)
+- [How to monitor new UK and EU grant funding opportunities](https://github.com/hqledgerline/uk-open-data-apify-examples/blob/main/guides/monitor-uk-eu-grants.md)
 
 ## Why use them
 
